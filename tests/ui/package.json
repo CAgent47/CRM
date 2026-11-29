@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Browser end-to-end check of the UI. Needs a running app (python -m app run) and a Chromium: set CHROME_PATH, or `npm i` to use the bundled @sparticuz/chromium.",
+  "scripts": { "e2e": "node e2e.mjs" },
+  "dependencies": { "puppeteer-core": "*" },
+  "optionalDependencies": { "@sparticuz/chromium": "*" }
+}

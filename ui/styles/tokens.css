@@ -1,0 +1,33 @@
+/* Design tokens. Custom properties inherit into every component's shadow tree,
+   so this file is the only place colours, spacing and type are defined. */
+:root {
+  --font: "Vazirmatn", "Segoe UI", Tahoma, system-ui, sans-serif;
+
+  --ink: #14214d;            /* lapis: navigation, headings on dark */
+  --ink-soft: #24356f;
+  --primary: #0b8f9c;        /* turquoise: the one action colour */
+  --primary-strong: #087682;
+  --primary-tint: #e1f3f5;
+
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --text: #172033;
+  --muted: #5b667a;
+  --border: #d9dfe8;
+  --border-strong: #b9c3d3;
+
+  --success: #1f7a52;   --success-tint: #e2f4ea;
+  --warning: #9a5b00;   --warning-tint: #fdf0d5;
+  --danger: #b42318;    --danger-tint: #fde8e6;
+  --info: #24569c;      --info-tint: #e4edfb;
+  --neutral-tint: #e9edf3;
+
+  --focus: #0b8f9c;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;
+  --space-5: 1.5rem; --space-6: 2rem;
+  --shadow-pop: 0 12px 32px rgb(20 33 77 / .22);
+
+  --fs-sm: .8125rem; --fs-md: .9375rem; --fs-lg: 1.125rem; --fs-xl: 1.5rem;
+}

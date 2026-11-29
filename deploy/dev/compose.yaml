@@ -1,0 +1,20 @@
+# Development PostgreSQL. Usage:  docker compose -f deploy/dev/compose.yaml --env-file .env up -d
+services:
+  db:
+    network_mode: bridge
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: a1crm
+      POSTGRES_USER: a1crm
+      POSTGRES_PASSWORD: ${A1CRM_DB_PASSWORD:?set A1CRM_DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - a1crm_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U a1crm -d a1crm"]
+      interval: 5s
+      retries: 10
+volumes:
+  a1crm_pgdata:

@@ -1,0 +1,4 @@
+# Desktop build on Windows: runtime deps + the webview + PyInstaller.
+-r requirements.txt
+pywebview>=5
+pyinstaller>=6.22

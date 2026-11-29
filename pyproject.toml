@@ -1,0 +1,5 @@
+# Tooling config only. Dependencies live in requirements*.txt; the app runs from source (python -m app),
+# so nothing needs to be pip-installed as a package.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
